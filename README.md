@@ -1,6 +1,6 @@
 # CookieKompas — GTM Template
 
-This folder contains the **GTM Custom Template** that installs the Adsvantage
+This folder contains the **GTM Custom Template** that installs the
 CookieKompas loader and sets Google Consent Mode v2 defaults from inside Google
 Tag Manager.
 
